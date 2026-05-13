@@ -55,3 +55,5 @@
 
 ```bash
 python game.py
+
+Дополнение 1
